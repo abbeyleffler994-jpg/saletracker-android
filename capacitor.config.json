@@ -1,0 +1,13 @@
+{
+  "appId": "com.alzaviyaan.saletracker",
+  "appName": "SaleTracker",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  }
+}
