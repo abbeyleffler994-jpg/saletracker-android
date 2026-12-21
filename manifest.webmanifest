@@ -1,0 +1,10 @@
+{
+  "name": "SaleTracker - Al-Zaviyaan Software",
+  "short_name": "SaleTracker",
+  "description": "Offline-first confectionery distribution POS & ledger app",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#043922",
+  "theme_color": "#0b5d3b",
+  "orientation": "portrait"
+}
